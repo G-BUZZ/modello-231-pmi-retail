@@ -1,0 +1,16 @@
+# Backup e file temporanei
+*_backup.md
+*.bak
+*.tmp
+~$*
+
+# File di sistema
+.DS_Store
+Thumbs.db
+
+# LibreOffice temporanei
+.~lock.*
+
+# Output futuri
+exports/
+dist/
